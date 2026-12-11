@@ -46,7 +46,7 @@ With over **20 years of experience** in telecom, networking, and cloud systems, 
 
 ---
 
-## 📘 Professional & Applied Projects
+## 📘 Professional Portfolio
 
 | Type | Description | Tools | Sample |
 |------|-------------|-------|--------|
@@ -57,7 +57,67 @@ With over **20 years of experience** in telecom, networking, and cloud systems, 
 
 ---
 
-## 🛠️ Technical Labs & Experiments
+### 🎓 Training Videos
+
+#### **DOCSIS Primer**
+
+Short “video nibble” tutorials for engineers unable to attend live ILT sessions.
+
+🎥 [Watch sample](https://app.screencast.com/U2oUr1yUZdkZB) — *Runtime: 5:10*
+
+> Tools: PowerPoint · Camtasia · Audacity
+
+---
+
+#### **Cloud Native & Kubernetes Primer**
+
+Introductory session on cloud-native architecture for telecom professionals.
+
+🎥 [Watch sample](https://app.screencast.com/b8jApEZLDT0uO) — *Runtime: 16:34*
+
+> Tools: PowerPoint · Camtasia · AI Voiceover
+
+---
+
+#### **VCCAP Product Training**
+
+Full product training with lab-based remote access environments.
+
+🎥 [Watch sample](https://app.screencast.com/bG0k5FZWnAJV8) — *Runtime: 5:06*
+
+> Tools: PowerPoint · AI Voiceover · Virtual Lab
+
+---
+
+## 🖋 Documentation Philosophy
+
+I believe the best documentation anticipates questions before they’re asked.
+
+My approach blends **clarity**, **structure**, and **empathy for the learner** — making complex systems understandable, repeatable, and actionable.
+
+---
+
+## 📫 Let’s Connect
+
+- 📧 [mrdolliver@icloud.com](mailto:mrdolliver@icloud.com)
+- 🔗 [LinkedIn](https://linkedin.com/in/robert-dolliver)
+---
+
+<p align="center">
+  <b>Let’s connect:</b>
+  <a href="https://linkedin.com/in/robert-dolliver">LinkedIn</a> •
+  <a href="mailto:mrdolliver@icloud.com">Email</a> •
+  <a href="https://github.com/mrdolliver">GitHub</a> •
+  <a href="https://mrdolliver.github.io">Portfolio Site</a>
+</p>
+
+---
+
+> *This README was created to showcase my technical documentation, training, and content development expertise. Feedback and collaboration ideas are always welcome!*
+
+---
+
+## 🛠️ Independent Technical Projects
 
 Independent technical projects exploring cloud infrastructure, networking, virtualization, and emerging technologies, with an emphasis on practical implementation and repeatable technical documentation.
 
@@ -98,62 +158,3 @@ Designed and deployed a cloud-hosted network simulation environment on Google Cl
 [View Project & Technical Documentation](https://github.com/mrdolliver/gns3)
 
 ---
-
-## 🎓 Training Videos
-
-### **DOCSIS Primer**
-
-Short “video nibble” tutorials for engineers unable to attend live ILT sessions.
-
-🎥 [Watch sample](https://app.screencast.com/U2oUr1yUZdkZB) — *Runtime: 5:10*
-
-> Tools: PowerPoint · Camtasia · Audacity
-
----
-
-### **Cloud Native & Kubernetes Primer**
-
-Introductory session on cloud-native architecture for telecom professionals.
-
-🎥 [Watch sample](https://app.screencast.com/b8jApEZLDT0uO) — *Runtime: 16:34*
-
-> Tools: PowerPoint · Camtasia · AI Voiceover
-
----
-
-### **VCCAP Product Training**
-
-Full product training with lab-based remote access environments.
-
-🎥 [Watch sample](https://app.screencast.com/bG0k5FZWnAJV8) — *Runtime: 5:06*
-
-> Tools: PowerPoint · AI Voiceover · Virtual Lab
-
----
-
-## 🖋 Documentation Philosophy
-
-I believe the best documentation anticipates questions before they’re asked.
-
-My approach blends **clarity**, **structure**, and **empathy for the learner** — making complex systems understandable, repeatable, and actionable.
-
----
-
-## 📫 Let’s Connect
-
-- 📧 [mrdolliver@icloud.com](mailto:mrdolliver@icloud.com)
-- 🔗 [LinkedIn](https://linkedin.com/in/robert-dolliver)
----
-
-<p align="center">
-  <b>Let’s connect:</b>
-  <a href="https://linkedin.com/in/robert-dolliver">LinkedIn</a> •
-  <a href="mailto:mrdolliver@icloud.com">Email</a> •
-  <a href="https://github.com/mrdolliver">GitHub</a> •
-  <a href="https://mrdolliver.github.io">Portfolio Site</a>
-</p>
-
----
-
-> *This README was created to showcase my technical documentation, training, and content development expertise. Feedback and collaboration ideas are always welcome!*
-
