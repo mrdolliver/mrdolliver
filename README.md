@@ -1,3 +1,4 @@
+
 <p align="center">
   <img src="https://github.com/mrdolliver/mrdolliver/blob/main/my_logo_200_200.png" alt="logo" width="160" />
 </p>
@@ -19,34 +20,36 @@
 
 ---
 
-# 👋 Hi, I’m Robert Dolliver  
+# 👋 Hi, I’m Robert Dolliver
 
-**Technical Training Manager** · **Technical Writer** · **Documentation Specialist**  
+**Technical Training Manager** · **Technical Writer** · **Documentation Specialist**
 
 With over **20 years of experience** in telecom, networking, and cloud systems, I’ve built training programs and documentation that make complex technology understandable and repeatable. My work bridges the gap between engineers, learners, and business stakeholders — turning technical depth into practical knowledge.
 
 ---
 
 ## ⚡ At a Glance
-- 🧭 20+ years building enterprise-level training and documentation programs  
-- 🎓 Certified Technical Trainer (CTT+) · Cloud-Native Certified Associate  
-- 🧰 Tools: Markdown · Camtasia · Captivate · Moodle · Linux  
+
+- 🧭 20+ years building enterprise-level training and documentation programs
+- 🎓 Certified Technical Trainer (CTT+) · Cloud-Native Certified Associate
+- 🧰 Tools: Markdown · Camtasia · Captivate · Moodle · Linux
 - 🌐 [LinkedIn](https://linkedin.com/in/robert-dolliver) · [GitHub](https://github.com/mrdolliver)
 
 ---
 
 ## 🚀 Core Expertise
-- **Instructional Design** – Curriculum development, e-learning, and blended delivery  
-- **Technical Documentation** – Writing clear, structured guides for technical audiences  
-- **Learning Systems** – LMS administration, content analytics, and AI-based course narration  
-- **Process & Workflow Documentation** – Standardizing internal procedures and best practices  
+
+- **Instructional Design** – Curriculum development, e-learning, and blended delivery
+- **Technical Documentation** – Writing clear, structured guides for technical audiences
+- **Learning Systems** – LMS administration, content analytics, and AI-based course narration
+- **Process & Workflow Documentation** – Standardizing internal procedures and best practices
 
 ---
 
-## 📘 Featured Portfolio
+## 📘 Professional & Applied Projects
 
 | Type | Description | Tools | Sample |
-|------|--------------|--------|---------|
+|------|-------------|-------|--------|
 | **Task-Based Guide** | Kubernetes sandbox deployment instructions | Markdown, VS Code | [How to Install K8s (PDF)](https://github.com/mrdolliver/mrdolliver/blob/main/docs/how_to_install_vanilla_K8s_on_Centos7.pdf) |
 | **Participant Guide** | Course companion for CMTS product training | MS Word / PDF | [Course 1010 Student Guide](https://github.com/mrdolliver/mrdolliver/blob/main/docs/Course_1010_Student_Guide.pdf) |
 | **Lab Guide** | Step-by-step technical lab for learners | MS Word / PDF | [Course 1010 Lab Guide](https://github.com/mrdolliver/mrdolliver/blob/main/docs/course_1010_lab_guide.pdf) |
@@ -54,39 +57,92 @@ With over **20 years of experience** in telecom, networking, and cloud systems, 
 
 ---
 
+## 🛠️ Technical Labs & Experiments
+
+Independent technical projects exploring cloud infrastructure, networking, virtualization, and emerging technologies, with an emphasis on practical implementation and repeatable technical documentation.
+
+### GNS3 Cloud Networking Lab — Proof of Concept
+
+Designed and deployed a cloud-hosted network simulation environment on Google Cloud Platform to evaluate remote networking labs and technical training infrastructure.
+
+**Project objectives:**
+
+- Evaluate cloud-hosted network simulation for remote technical training.
+- Establish connectivity between a desktop GNS3 client and a remote Linux server.
+- Assess infrastructure requirements and resource limitations.
+- Document configuration, troubleshooting procedures, and technical findings.
+
+**Technologies:**
+
+| Component | Technology |
+|-----------|------------|
+| Cloud infrastructure | Google Cloud Compute Engine |
+| Operating system | Ubuntu Linux 22.04 LTS |
+| Network simulation | GNS3 3.0.5 |
+| Virtualization | QEMU |
+| Service management | systemd |
+| Connectivity | SSH, REST API, VPC firewall rules |
+| Documentation | Markdown, Git, GitHub |
+
+**Proof-of-concept outcomes:**
+
+- Established remote GNS3 client/server connectivity.
+- Verified GNS3 API responsiveness.
+- Configured Linux service management.
+- Investigated CPU, memory, and virtualization constraints.
+- Documented infrastructure configuration and troubleshooting findings.
+- Preserved the historical enterprise network lab design.
+
+**Status:** Proof-of-concept evaluation completed. Resource limitations and unresolved operational issues documented.
+
+[View Project & Technical Documentation](https://github.com/mrdolliver/gns3)
+
+---
+
 ## 🎓 Training Videos
 
-### **DOCSIS Primer**  
-Short “video nibble” tutorials for engineers unable to attend live ILT sessions.  
-🎥 [Watch sample](https://app.screencast.com/U2oUr1yUZdkZB) — *Runtime: 5:10*  
-> Tools: PowerPoint · Camtasia · Audacity  
+### **DOCSIS Primer**
+
+Short “video nibble” tutorials for engineers unable to attend live ILT sessions.
+
+🎥 [Watch sample](https://app.screencast.com/U2oUr1yUZdkZB) — *Runtime: 5:10*
+
+> Tools: PowerPoint · Camtasia · Audacity
 
 ---
 
-### **Cloud Native & Kubernetes Primer**  
-Introductory session on cloud-native architecture for telecom professionals.  
-🎥 [Watch sample](https://app.screencast.com/b8jApEZLDT0uO) — *Runtime: 16:34*  
-> Tools: PowerPoint · Camtasia · AI Voiceover  
+### **Cloud Native & Kubernetes Primer**
+
+Introductory session on cloud-native architecture for telecom professionals.
+
+🎥 [Watch sample](https://app.screencast.com/b8jApEZLDT0uO) — *Runtime: 16:34*
+
+> Tools: PowerPoint · Camtasia · AI Voiceover
 
 ---
 
-### **VCCAP Product Training**  
-Full product training with lab-based remote access environments.  
-🎥 [Watch sample](https://app.screencast.com/bG0k5FZWnAJV8) — *Runtime: 5:06*  
-> Tools: PowerPoint · AI Voiceover · Virtual Lab  
+### **VCCAP Product Training**
+
+Full product training with lab-based remote access environments.
+
+🎥 [Watch sample](https://app.screencast.com/bG0k5FZWnAJV8) — *Runtime: 5:06*
+
+> Tools: PowerPoint · AI Voiceover · Virtual Lab
 
 ---
 
-## 🖋 Documentation Philosophy  
-I believe the best documentation anticipates questions before they’re asked.  
-My approach blends **clarity**, **structure**, and **empathy for the learner** — making complex systems understandable, repeatable, and actionable.  
+## 🖋 Documentation Philosophy
+
+I believe the best documentation anticipates questions before they’re asked.
+
+My approach blends **clarity**, **structure**, and **empathy for the learner** — making complex systems understandable, repeatable, and actionable.
 
 ---
 
-## 📫 Let’s Connect  
-- 📧 [mrdolliver@icloud.com](mailto:mrdolliver@icloud.com)  
+## 📫 Let’s Connect
+
+- 📧 [mrdolliver@icloud.com](mailto:mrdolliver@icloud.com)
 - 🔗 [LinkedIn](https://linkedin.com/in/robert-dolliver)
-
 ---
 
 <p align="center">
@@ -100,3 +156,4 @@ My approach blends **clarity**, **structure**, and **empathy for the learner** �
 ---
 
 > *This README was created to showcase my technical documentation, training, and content development expertise. Feedback and collaboration ideas are always welcome!*
+
